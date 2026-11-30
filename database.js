@@ -5,7 +5,7 @@
 
 const SUPABASE_URL = "https://szavatddgmgvydjozsxr.supabase.co";
 
-const SUPABASE_KEY = "PEGA_AQUI_TU_PUBLISHABLE_KEY";
+const SUPABASE_KEY = "sb_publishable_VA0AHp19VfpSiF2YxolD3A_jmEOKtoJ";
 
 const supabaseClient = window.supabase.createClient(
     SUPABASE_URL,
